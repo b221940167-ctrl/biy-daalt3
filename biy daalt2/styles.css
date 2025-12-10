@@ -1,0 +1,22 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  background: url('https://source.unsplash.com/1600x900/?burger,restaurant') no-repeat center center/cover;
+  height: 90vh;
+}
+
+.hero h1 {
+  text-shadow: 2px 2px 10px rgba(67, 0, 250, 0.5);
+}
+
+.card {
+  border: none;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
