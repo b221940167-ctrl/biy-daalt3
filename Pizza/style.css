@@ -1,0 +1,69 @@
+body {
+    background: #f8f8f8;
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+    background: url("img/background.jpg") center/cover no-repeat;
+    height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.navbar {
+    background: #ff3c00 !important;
+}
+
+.navbar-brand img {
+    height: 45px;
+}
+
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+    height: 240px;
+    object-fit: cover;
+    border-bottom: 4px solid #ff3c00;
+}
+
+.footer {
+    background: #222;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 0;
+    opacity: 0.8;
+}
+
+.social-icons i {
+    font-size: 24px;
+    margin: 0 10px;
+    color: #ff3c00;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    color: white;
+}
